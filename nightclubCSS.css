@@ -1,0 +1,106 @@
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("discoballdarker.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  gap: 10px;
+  
+}
+
+#title {
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+  font-size: 50px;
+  margin-top: 80px;
+  letter-spacing: -1px;
+  text-shadow:
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black,
+          0px  0px 20px rgb(0, 0, 0, 5),
+     0px  0px 40px rgb(0, 0, 0, 5);
+}
+
+#text {
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+  font-size: 25px;
+  text-shadow:
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black,
+    0px  0px 20px rgb(0, 0, 0, 5),
+     0px  0px 40px rgb(0, 0, 0, 5);
+max-width: 80%;
+  word-wrap: break-word;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#inputs {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  width: 200px;
+  height: 50px;
+  padding: 5px 10px;
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+button {
+  padding: 8px 16px;
+  width: 300px;
+  height: 50px;
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+#copyButton {
+  padding: 8px 16px;
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  display: block;
+  margin: 0 auto;
+}
+
+#result {
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(243, 139, 255);
+  font-size: 50px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  text-shadow:
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 10px 20px;
+  border-radius: 8px;
+
+  word-wrap: break-word;
+}
+
+#discoball {
+  height: 200px;
+  width: 200px;
+}
