@@ -133,3 +133,9 @@ function copyResult() {
   const result = document.getElementById("result").innerText;
   navigator.clipboard.writeText(result);
 }
+
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    generateName();
+  }
+});
