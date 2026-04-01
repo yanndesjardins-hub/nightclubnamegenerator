@@ -25,7 +25,7 @@ const name1 = [
   "La Grange",
   "La Grotte",
   "Le Plaisir",
-  "le Soleil",
+  "Le Soleil",
   "La Lune",
   "La Caravane",
   "L'Extase",
@@ -42,6 +42,8 @@ const name1 = [
   "Le Boa",
   "Le Scorpion",
   "La Louve",
+  "Le Lapin",
+  "La Taverne",
 ];
 
 const name2M = [
@@ -62,7 +64,6 @@ const name2M = [
   "Envoutant",
   "Vibrant",
   "Ambiancé",
-  "Chaud",
   "Frémissant",
   "Enivrant",
 ];
@@ -85,7 +86,6 @@ const name2F = [
   "Envoutante",
   "Vibrante",
   "Ambiancée",
-  "Chaude",
   "Frémissante",
   "Enivrante",
 ];
@@ -95,18 +95,31 @@ function generateName() {
   const nom = document.getElementById("nom").value;
 
   if (prenom === "" || nom === "") {
-    document.getElementById("result").innerText = "Please provide first and last name";
+    document.getElementById("result").innerText =
+      "Please provide first and last name";
+      document.getElementById("result").style.backgroundColor =
+        "rgba(0, 0, 0, 0.4)";
   } else {
     const generatename1 = name1[Math.floor(Math.random() * name1.length)];
 
     const exceptionsMasculin = ["L'Enfer"];
 
-    if (generatename1.startsWith("La ") || (generatename1.startsWith("L'") && !exceptionsMasculin.includes(generatename1))) {
+    if (
+      generatename1.startsWith("La ") ||
+      (generatename1.startsWith("L'") &&
+        !exceptionsMasculin.includes(generatename1))
+    ) {
       const generatename2 = name2F[Math.floor(Math.random() * name2F.length)];
-      document.getElementById("result").innerText = generatename1 + " " + generatename2;
+      document.getElementById("result").innerText =
+        generatename1 + " " + generatename2;
+      document.getElementById("result").style.backgroundColor =
+        "rgba(0, 0, 0, 0.4)";
     } else {
       const generatename2 = name2M[Math.floor(Math.random() * name2M.length)];
-      document.getElementById("result").innerText = generatename1 + " " + generatename2;
+      document.getElementById("result").innerText =
+        generatename1 + " " + generatename2;
+      document.getElementById("result").style.backgroundColor =
+        "rgba(0, 0, 0, 0.4)";
     }
 
     // On affiche le bouton "Copy" maintenant qu'un résultat est généré

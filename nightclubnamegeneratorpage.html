@@ -3,21 +3,22 @@
   <head>
     <title>Ma page</title>
     <link rel="stylesheet" href="nightclubCSS.css">
-  </head>
+    </head>
   <body id="container">
     <div id="title">Night Club Name Generator.</div>
-    <div id="text">In case you want to open a Night Club in France, <br> here is some help to find out your Night Club name <br>(The data you provide is not recorded).</div>
+    <div id="text">In case you want to open a Night Club in France, <br> here is some help to find out your Night Club name.<br>(Your data is not stored)</div>
     <div>
       <div id="form">
         <div id="inputs">
           <input type="text" id="prenom" placeholder="First Name" />
           <input type="text" id="nom" placeholder="Last Name" />
         </div>
-        <button onclick="generateName()">Generate your Nightclub Name</button>
+        <button onclick="generateName()">Generate</button>
       </div>
-      <p id="result"></p>
+      <p id="result" ></p>
       <button id="copyButton" onclick="copyResult()" style="display:none">Copy</button>
     </div>
     <script src="nightclubnamegenerator.js"></script>
   </body>
+  <footer><a href="https://www.instagram.com/jandecent" target="_blank">by Jan Decent</a></footer>
 </html>
