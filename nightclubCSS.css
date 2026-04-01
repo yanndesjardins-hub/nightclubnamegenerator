@@ -14,7 +14,7 @@
 #title {
   font-family: 'Times New Roman', Times, serif;
   color: white;
-  font-size: clamp(3rem, 8vw, 3rem);
+  font-size: clamp(4rem, 8vw, 3rem);
   margin-top: 30px;
   padding: 1rem;
   letter-spacing: -2px;
@@ -30,7 +30,7 @@
 #text {
   font-family: 'Times New Roman', Times, serif;
   color: white;
-  font-size: clamp(2rem, 2vw, 3rem);
+  font-size: clamp(2.7rem, 2vw, 3rem);
   line-height:1;
   padding: 1rem;
   margin-bottom: 1rem;
@@ -59,38 +59,37 @@
 }
 
 input {
-  width: 200px;
-  height: 30px;
+  width: clamp(120px, 35vw, 200px);   /* adaptatif au lieu de fixe */
+  height: clamp(40px, 6vw, 50px);     /* adaptatif au lieu de fixe */
   padding: 5px 10px;
-  font-size: clamp(1.5rem, 1vw, 1rem);
+  font-size: clamp(2rem, 3vw, 1.5rem); /* 1vw → 3vw, min 1rem au lieu de 1.5rem */
   font-family: 'Times New Roman', Times, serif;
 }
 
 button {
-  width: 200px;
-  height: 40px;
-  font-size: clamp(1.5rem, 1vw, 1rem);
+  width: clamp(200px, 50vw, 250px);   /* adaptatif au lieu de fixe */
+  height: clamp(40px, 6vw, 50px);     /* adaptatif au lieu de fixe */
+  font-size: clamp(2rem, 3vw, 1.5rem); /* 1vw → 3vw */
   font-family: 'Times New Roman', Times, serif;
   margin-bottom: -20px;
 }
 
 #copyButton {
+  width: clamp(150px, 40vw, 200px);   /* adaptatif au lieu de fixe */
+  height: clamp(40px, 6vw, 50px);     /* adaptatif au lieu de fixe */
+  font-size: clamp(1rem, 3vw, 1.5rem); /* 1vw → 3vw */
   padding: 8px 8px;
-  width: 200px;
-  height: 40px;
-  font-size: clamp(1.5rem, 1vw, 1rem);
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0 auto;
   margin-top: 2px;
   font-family: 'Times New Roman', Times, serif;
-  }
-
+}
 #result {
   font-family: 'Times New Roman', Times, serif;
   color: rgb(243, 139, 255);
-  font-size: clamp(1.8rem, 6vw, 3rem);
+  font-size: clamp(3.7rem, 6vw, 3rem);
   font-weight: bold;
   padding : 3px 15px;
   margin-bottom: 10px;
